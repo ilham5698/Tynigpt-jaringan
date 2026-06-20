@@ -12,13 +12,13 @@ print("GPU name:", torch.cuda.get_device_name(0) if torch.cuda.is_available() el
 
 import sentencepiece as spm
 
-with open("corpus.txt", "r", encoding="utf-8") as f:
+with open("corpus_jaringan.txt", "r", encoding="utf-8") as f:
     text = f.read()
 
 # Mode 1: BPE Tokenization
 print("=== Mode 1: BPE Tokenization ===")
 spm.SentencePieceTrainer.Train(
-    input="corpus.txt",
+    input="corpus_jaringan.txt",
     model_prefix="tokenizer",
     vocab_size=200,
     model_type="bpe"
@@ -47,7 +47,7 @@ def get_batch(batch_size=16):
     return x, y
 
 
-class MotoGPT(nn.Module):
+class JaringanGPT(nn.Module):
     def __init__(self):
         super().__init__()
         self.token_embedding = nn.Embedding(vocab_size, embedding_dim)
@@ -82,7 +82,7 @@ class MotoGPT(nn.Module):
 
 
 # Training BPE
-model = MotoGPT()
+model = JaringanGPT()
 optimizer = torch.optim.AdamW(model.parameters(), lr=lr)
 for step in range(epochs):
     xb, yb = get_batch()
@@ -93,7 +93,7 @@ for step in range(epochs):
     if step % 300 == 0:
         print(f"Step {step}, loss={loss.item():.4f}")
 
-context = torch.tensor([sp.encode("MotoGP adalah ajang balap motor")], dtype=torch.long)
+context = torch.tensor([sp.encode("Jaringan komputer adalah")], dtype=torch.long)
 out = model.generate(context, max_new_tokens=100)
 print("Generated text (BPE):")
 print(sp.decode(out[0].tolist()))
@@ -102,7 +102,7 @@ print(sp.decode(out[0].tolist()))
 # Mode 2: Unigram Tokenization
 print("=== Mode 2: Unigram Tokenization ===")
 spm.SentencePieceTrainer.Train(
-    input="corpus.txt",
+    input="corpus_jaringan.txt",
     model_prefix="tokenizer_unigram",
     vocab_size=200,
     model_type="unigram"
@@ -116,7 +116,7 @@ print("Token count:", len(ids2))
 
 vocab_size2 = sp2.get_piece_size()
 
-model2 = MotoGPT.__new__(MotoGPT)
+model2 = JaringanGPT.__new__(JaringanGPT)
 nn.Module.__init__(model2)
 model2.token_embedding = nn.Embedding(vocab_size2, embedding_dim)
 model2.position_embedding = nn.Embedding(block_size, embedding_dim)
@@ -141,7 +141,7 @@ for step in range(epochs):
     if step % 300 == 0:
         print(f"Step {step}, loss={loss.item():.4f}")
 
-context2 = torch.tensor([sp2.encode("MotoGP adalah ajang balap motor")], dtype=torch.long)
+context2 = torch.tensor([sp2.encode("Jaringan komputer adalah")], dtype=torch.long)
 out2 = model2.generate(context2, max_new_tokens=100)
 print("Generated text (Unigram):")
 print(sp2.decode(out2[0].tolist()))
@@ -160,7 +160,7 @@ data3 = torch.tensor(ids3, dtype=torch.long)
 print("Vocab size (Char):", vocab_size3)
 print("Token count:", len(ids3))
 
-model3 = MotoGPT.__new__(MotoGPT)
+model3 = JaringanGPT.__new__(JaringanGPT)
 nn.Module.__init__(model3)
 model3.token_embedding = nn.Embedding(vocab_size3, embedding_dim)
 model3.position_embedding = nn.Embedding(block_size, embedding_dim)
@@ -185,7 +185,7 @@ for step in range(epochs):
     if step % 300 == 0:
         print(f"Step {step}, loss={loss.item():.4f}")
 
-context3 = torch.tensor([encode3("MotoGP adalah ajang balap motor")], dtype=torch.long)
+context3 = torch.tensor([encode3("Jaringan komputer adalah")], dtype=torch.long)
 out3 = model3.generate(context3, max_new_tokens=100)
 print("Generated text (Char):")
 print(decode3(out3[0].tolist()))

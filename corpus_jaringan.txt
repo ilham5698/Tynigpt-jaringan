@@ -1,0 +1,39 @@
+Jaringan komputer adalah kumpulan perangkat yang saling terhubung untuk berbagi data dan sumber daya. Jaringan komputer memungkinkan komunikasi antar perangkat di berbagai lokasi yang berbeda.
+
+Jenis jaringan komputer dibedakan berdasarkan jangkauan geografisnya. Local Area Network atau LAN adalah jaringan yang mencakup area kecil seperti gedung atau kampus. Wide Area Network atau WAN adalah jaringan yang mencakup area yang sangat luas seperti antar kota atau negara.
+
+Protokol jaringan adalah aturan yang mengatur cara komunikasi antar perangkat dalam jaringan. TCP/IP atau Transmission Control Protocol/Internet Protocol adalah protokol utama yang digunakan di internet. Protokol ini memastikan data terkirim dengan benar dan lengkap.
+
+Router adalah perangkat jaringan yang berfungsi untuk menghubungkan dua atau lebih jaringan yang berbeda. Router bertugas untuk menentukan jalur terbaik dalam pengiriman data dari sumber ke tujuan.
+
+Switch adalah perangkat jaringan yang berfungsi untuk menghubungkan beberapa perangkat dalam satu jaringan lokal. Switch bekerja pada lapisan data link dalam model OSI. Switch lebih cerdas dibandingkan hub karena dapat mengirim data langsung ke perangkat tujuan.
+
+Hub adalah perangkat jaringan sederhana yang berfungsi untuk menghubungkan beberapa perangkat dalam satu jaringan. Hub mengirimkan data ke semua perangkat yang terhubung tanpa memfilter tujuan data tersebut.
+
+Access point adalah perangkat yang memungkinkan perangkat nirkabel untuk terhubung ke jaringan kabel. Access point berfungsi sebagai jembatan antara jaringan kabel dan jaringan nirkabel.
+
+Model OSI atau Open Systems Interconnection adalah model referensi yang menggambarkan bagaimana komunikasi jaringan bekerja. Model OSI terdiri dari tujuh lapisan yaitu lapisan fisik, data link, jaringan, transport, sesi, presentasi, dan aplikasi.
+
+Lapisan fisik adalah lapisan pertama dalam model OSI yang bertanggung jawab atas transmisi bit-bit data melalui media fisik. Media fisik yang digunakan dapat berupa kabel tembaga, kabel serat optik, atau gelombang radio.
+
+Lapisan data link bertanggung jawab atas transfer data yang handal antara dua node yang langsung terhubung. Lapisan ini mengatur pendeteksian dan koreksi kesalahan dalam transmisi data.
+
+Lapisan jaringan bertanggung jawab atas pengalamatan logis dan penentuan jalur dalam jaringan. Internet Protocol atau IP bekerja pada lapisan ini untuk memberikan alamat kepada setiap perangkat dalam jaringan.
+
+Lapisan transport bertanggung jawab atas pengiriman data end-to-end antara aplikasi di dua host yang berbeda. TCP atau Transmission Control Protocol menyediakan pengiriman data yang handal dengan mekanisme konfirmasi dan pengiriman ulang.
+
+IP Address adalah alamat unik yang diberikan kepada setiap perangkat dalam jaringan komputer. IPv4 menggunakan format empat oktet angka yang dipisahkan oleh titik seperti 192.168.1.1. IPv6 dikembangkan untuk mengatasi keterbatasan jumlah alamat pada IPv4.
+
+Subnet mask digunakan untuk membagi jaringan menjadi beberapa subjaringan yang lebih kecil. Proses pembagian jaringan menjadi subjaringan disebut subnetting. Subnetting membantu dalam manajemen jaringan yang lebih efisien.
+
+DNS atau Domain Name System adalah sistem yang mengkonversi nama domain menjadi alamat IP. Ketika pengguna mengetikkan alamat website seperti www.google.com, DNS akan mengkonversinya menjadi alamat IP yang dapat dipahami oleh komputer.
+
+DHCP atau Dynamic Host Configuration Protocol adalah protokol yang secara otomatis memberikan konfigurasi jaringan kepada perangkat. DHCP memberikan alamat IP, subnet mask, gateway, dan informasi DNS secara otomatis.
+
+Firewall adalah sistem keamanan jaringan yang memantau dan mengontrol lalu lintas jaringan. Firewall dapat berupa perangkat keras atau perangkat lunak yang melindungi jaringan dari ancaman eksternal.
+
+VPN atau Virtual Private Network adalah teknologi yang memungkinkan pengguna untuk membuat koneksi yang aman melalui jaringan publik. VPN mengenkripsi data yang dikirimkan sehingga lebih aman dari penyadapan.
+
+Bandwidth adalah kapasitas maksimum saluran komunikasi untuk mentransmisikan data dalam satuan waktu tertentu. Bandwidth biasanya diukur dalam bit per detik atau bps. Semakin besar bandwidth, semakin banyak data yang dapat ditransmisikan.
+
+Topologi jaringan adalah susunan fisik atau logis dari perangkat dalam suatu jaringan. Topologi bus menggunakan satu kabel utama sebagai jalur komunikasi bersama. Topologi star menghubungkan semua perangkat ke satu titik pusat seperti switch atau hub.
